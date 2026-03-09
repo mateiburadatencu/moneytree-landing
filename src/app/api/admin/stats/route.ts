@@ -2,6 +2,8 @@ import { NextRequest, NextResponse } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 import { createServiceClient } from "@/lib/supabase";
 
+export const dynamic = "force-dynamic";
+
 const PRICE_MAP: Record<string, number> = {
   "basic-1": 2.99,
   "basic-5": 9.99,

@@ -3,6 +3,8 @@ import { createServiceClient } from "@/lib/supabase";
 import { createServerClient } from "@supabase/ssr";
 import { cookies } from "next/headers";
 
+export const dynamic = "force-dynamic";
+
 export async function GET() {
   try {
     // Get the authenticated user from the request cookies
