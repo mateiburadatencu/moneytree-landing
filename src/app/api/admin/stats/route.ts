@@ -52,7 +52,7 @@ export async function GET(req: NextRequest) {
 
   let totalRevenue = 0;
   let chatRevenue = 0;
-  let totalPurchases = sessions.length;
+  const totalPurchases = sessions.length;
   let chatUnlocks = 0;
 
   const tierCounts: Record<string, number> = { basic: 0, max: 0 };
